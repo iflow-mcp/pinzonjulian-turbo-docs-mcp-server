@@ -1,0 +1,8 @@
+[Fri Feb  6 11:16:24 UTC 2026] [INFO] 开始处理项目
+[Fri Feb  6 11:16:27 UTC 2026] [INFO] 语言识别完成：nodejs
+[Fri Feb  6 11:16:30 UTC 2026] [INFO] SKILL判断：不是SKILL项目
+[Fri Feb  6 11:16:30 UTC 2026] [INFO] MCP服务端判断：是MCP服务端项目，使用@modelcontextprotocol/sdk
+[Fri Feb  6 11:16:30 UTC 2026] [INFO] 项目状态：未过期，活跃项目
+[Fri Feb  6 11:16:47 UTC 2026] [INFO] 修改package.json完成，包名：@iflow-mcp/pinzonjulian-turbo-docs-mcp-server，bin key：iflow-mcp-pinzonjulian-turbo-docs-mcp-server
+[Fri Feb  6 11:16:56 UTC 2026] [INFO] 添加shebang到build/index.js
+[Fri Feb  6 11:17:02 UTC 2026] [INFO] 本地测试成功，发现13个工具
